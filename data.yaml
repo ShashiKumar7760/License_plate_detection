@@ -1,0 +1,7 @@
+train: /kaggle/input/ccpd-dataset/ccpd/images/train
+val: /kaggle/input/ccpd-dataset/ccpd/images/val
+test: /kaggle/input/ccpd-dataset/ccpd/images/test
+
+nc: 1 
+names: ['License_Plate']
+
